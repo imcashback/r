@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T20:30:08.970Z",
+  "exportedAt": "2026-12-07T20:31:16.757Z",
   "settings": {
     "brandName": "IM Cashback",
     "primaryColor": "#2e3192",
@@ -26,9 +26,9 @@
     "adminSecretName": "Babu Raveendra Nadig",
     "adminSecretMobile": "8431142207",
     "sheetsApiUrl": "",
-    "githubLiveUrl": "",
-    "githubOwner": "",
-    "githubRepo": "",
+    "githubLiveUrl": "https://imcashback.github.io/r/",
+    "githubOwner": "imcashback",
+    "githubRepo": "r",
     "githubBranch": "main",
     "bgStyle": "indiamart"
   },
