@@ -1,9 +1,9 @@
 {
+  "exportedAt": "2026-12-07T20:29:08.709Z",
   "settings": {
     "brandName": "IM Cashback",
     "primaryColor": "#2e3192",
     "secondaryColor": "#00a699",
-    "bgStyle": "indiamart",
     "logoDataUrl": "",
     "page1Heading": "Verify Your Registered Mobile Number",
     "page1Subheading": "Enter your registered 10-digit mobile number to check eligibility, choose your subscription plan, and claim your assured cashback.",
@@ -20,31 +20,19 @@
       "Receive your confirmed cashback receipt along with a unique Reference ID.",
       "Proceed to the payment page and complete your subscription to receive your cashback within 24 hours."
     ],
+    "payUrl": "https://pay.indiamart.com",
     "contactDetails": "Support: support@imcashback.com | +91 98765 43210",
-    "footerText": "© 2026 IM Cashback. All rights reserved."
+    "footerText": "© 2026 IM Cashback. All rights reserved.",
+    "adminSecretName": "Babu Raveendra Nadig",
+    "adminSecretMobile": "8431142207",
+    "sheetsApiUrl": "",
+    "githubLiveUrl": "",
+    "githubOwner": "",
+    "githubRepo": "",
+    "githubBranch": "main",
+    "bgStyle": "indiamart"
   },
-  "creds": {
-    "username": "admin@cashback.com",
-    "password": "admin123"
-  },
-  "companies": [
-    {
-      "id": "comp_1795981863104",
-      "mobile": "8431142207"
-    },
-    {
-      "id": "comp_1",
-      "mobile": "9876543210"
-    },
-    {
-      "id": "comp_2",
-      "mobile": "9820112233"
-    },
-    {
-      "id": "comp_3",
-      "mobile": "9845012345"
-    }
-  ],
+  "companies": [],
   "offers": [
     {
       "id": "offer_1",
@@ -67,6 +55,5 @@
       }
     }
   ],
-  "redemptions": [],
-  "updatedAt": 1795981863104
+  "redemptions": []
 }
